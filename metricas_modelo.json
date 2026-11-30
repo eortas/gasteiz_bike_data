@@ -1,11 +1,11 @@
 {
-    "mae": 0.84,
-    "rmse": 1.25,
-    "r2": 0.867,
-    "recall": 80.5,
+    "mae": 0.82,
+    "rmse": 1.22,
+    "r2": 0.861,
+    "recall": 80.3,
     "mae_cv_promedio": 0.83,
     "rmse_cv_promedio": 1.28,
-    "fecha_corte_test": "2026-10-23T06:25:25.000000",
+    "fecha_corte_test": "2026-10-28T22:20:36.000000000",
     "catalogo_estaciones": [
         "st_d4sl1494gpvs73agno80",
         "st_d4sl14d0ol7c73bfvs4g",
@@ -23,125 +23,125 @@
     "metricas_por_estacion": [
         {
             "estacion": "4 Antso Jakituna - Sancho el Sabio",
-            "mae": 1.52,
-            "n": 8947
+            "mae": 1.47,
+            "n": 9356
         },
         {
             "estacion": "2 Leizaola plaza - Plaza de Leizaola",
-            "mae": 1.21,
-            "n": 8947
-        },
-        {
-            "estacion": "3 Ballester apezpikua - Obispo Ballester",
-            "mae": 1.08,
-            "n": 8947
+            "mae": 1.19,
+            "n": 9356
         },
         {
             "estacion": "1 Autobus geltokia - Estación de autobuses",
-            "mae": 1.06,
-            "n": 8947
+            "mae": 1.07,
+            "n": 9356
+        },
+        {
+            "estacion": "3 Ballester apezpikua - Obispo Ballester",
+            "mae": 1.01,
+            "n": 9356
         },
         {
             "estacion": "9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo",
-            "mae": 0.86,
-            "n": 8947
+            "mae": 0.84,
+            "n": 9356
+        },
+        {
+            "estacion": "7 Salburuko gizarte-etxea - C.C. Salburua",
+            "mae": 0.71,
+            "n": 9356
         },
         {
             "estacion": "6 Unibertsitatea - Universidad",
             "mae": 0.7,
-            "n": 8947
-        },
-        {
-            "estacion": "7 Salburuko gizarte-etxea - C.C. Salburua",
-            "mae": 0.69,
-            "n": 8947
-        },
-        {
-            "estacion": "10 AUO - HUA",
-            "mae": 0.64,
-            "n": 8947
+            "n": 9356
         },
         {
             "estacion": "11 San Martin (Udala) - Ayuntamiento San Martín",
-            "mae": 0.63,
-            "n": 8947
+            "mae": 0.68,
+            "n": 9356
         },
         {
             "estacion": "8 Tren geltokia - Estación de Tren",
-            "mae": 0.61,
-            "n": 8947
+            "mae": 0.6,
+            "n": 9356
         },
         {
-            "estacion": "12 Zabalganeko gizarte-etxea - CC Zabalgana",
-            "mae": 0.53,
-            "n": 8947
+            "estacion": "10 AUO - HUA",
+            "mae": 0.57,
+            "n": 9356
         },
         {
             "estacion": "5 Mendizorrotza - Mendizorroza",
+            "mae": 0.52,
+            "n": 9356
+        },
+        {
+            "estacion": "12 Zabalganeko gizarte-etxea - CC Zabalgana",
             "mae": 0.51,
-            "n": 8947
+            "n": 9356
         }
     ],
     "importancias": [
         {
-            "Variable": "bicis_disponibles",
-            "Importancia": 1371
-        },
-        {
             "Variable": "hora",
-            "Importancia": 1297
+            "Importancia": 1340
         },
         {
             "Variable": "temperatura",
-            "Importancia": 1253
+            "Importancia": 1312
         },
         {
-            "Variable": "id_estacion",
-            "Importancia": 1040
+            "Variable": "bicis_disponibles",
+            "Importancia": 1309
         },
         {
             "Variable": "tendencia_30m",
-            "Importancia": 1028
+            "Importancia": 1073
+        },
+        {
+            "Variable": "id_estacion",
+            "Importancia": 1030
         },
         {
             "Variable": "viento_kmh",
-            "Importancia": 907
+            "Importancia": 834
         },
         {
             "Variable": "dia_semana",
-            "Importancia": 469
+            "Importancia": 474
         },
         {
             "Variable": "anclajes_disponibles",
-            "Importancia": 404
+            "Importancia": 415
         },
         {
             "Variable": "pct_ocupacion",
-            "Importancia": 300
+            "Importancia": 314
         },
         {
             "Variable": "tendencia_15m",
-            "Importancia": 265
+            "Importancia": 264
         },
         {
             "Variable": "capacidad",
-            "Importancia": 259
+            "Importancia": 243
         },
         {
             "Variable": "es_vacaciones_upv",
-            "Importancia": 217
-        },
-        {
-            "Variable": "es_festivo",
-            "Importancia": 86
+            "Importancia": 198
         },
         {
             "Variable": "es_la_blanca",
-            "Importancia": 80
+            "Importancia": 84
+        },
+        {
+            "Variable": "es_festivo",
+            "Importancia": 79
         },
         {
             "Variable": "llueve",
-            "Importancia": 24
+            "Importancia": 31
         },
         {
             "Variable": "es_finde",
