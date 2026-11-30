@@ -5,6 +5,7 @@ import pandas as pd
 import joblib
 
 from demanda import cargar_demanda_estaciones
+from features_dataset import cargar_features
 from inferencia import construir_estado_inferencia, predecir_30m
 from obtener_meteo import obtener_meteo_actual
 from obtener_mugibike_realtime import obtener_estaciones_mugibike_realtime
@@ -25,7 +26,7 @@ def cargar_modelo():
 
 @st.cache_data
 def cargar_datos():
-    df_features = pd.read_csv('features_historico.csv')
+    df_features = cargar_features()
     df_features['timestamp'] = pd.to_datetime(df_features['timestamp'], format='ISO8601')
     df_distancias = pd.read_csv('matriz_distancias_estaciones.csv')
     return df_features, df_distancias

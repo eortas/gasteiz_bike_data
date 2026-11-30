@@ -4,6 +4,7 @@ import numpy as np
 import joblib
 
 from demanda import cargar_demanda_estaciones, tabla_franja, valor_franja
+from features_dataset import cargar_features
 from inferencia import construir_estado_inferencia, predecir_30m
 from priorizacion import meta_relleno, score_con_tiempo, score_destino
 
@@ -14,7 +15,7 @@ if hasattr(sys.stdout, 'reconfigure'):
 def cargar_datos():
     modelo = joblib.load('modelo_lightgbm.joblib')
     df_distancias = pd.read_csv('matriz_distancias_estaciones.csv')
-    df_features = pd.read_csv('features_historico.csv')
+    df_features = cargar_features()
     df_features['timestamp'] = pd.to_datetime(df_features['timestamp'], format='ISO8601')
     df_demanda = cargar_demanda_estaciones()
     return modelo, df_distancias, df_features, df_demanda

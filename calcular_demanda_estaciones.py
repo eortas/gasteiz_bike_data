@@ -2,9 +2,8 @@
 
 import sys
 
-import pandas as pd
-
 from demanda import RUTA_DEMANDA, calcular_demanda_historica
+from features_dataset import cargar_features
 
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
@@ -12,7 +11,7 @@ if hasattr(sys.stdout, 'reconfigure'):
 
 def main():
     print("Calculando demanda histórica por estación, hora y tipo de día...")
-    df_features = pd.read_csv('features_historico.csv')
+    df_features = cargar_features()
     demanda = calcular_demanda_historica(df_features)
 
     if demanda.empty:

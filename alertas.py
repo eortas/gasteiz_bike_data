@@ -5,6 +5,7 @@ import joblib
 
 from config import FEATURE_COLS
 from demanda import cargar_demanda_estaciones, tabla_franja, valor_franja
+from features_dataset import cargar_features
 from inferencia import construir_estado_inferencia, predecir_30m
 from obtener_meteo import obtener_meteo_actual
 
@@ -20,7 +21,7 @@ def cargar_modelo_y_matriz():
 
 def obtener_ultimo_estado():
     """Reconstruimos el estado con la hora, calendario y tendencias actuales."""
-    df = pd.read_csv('features_historico.csv')
+    df = cargar_features()
     df['timestamp'] = pd.to_datetime(df['timestamp'], format='ISO8601')
     return construir_estado_inferencia(df, meteo_actual=obtener_meteo_actual())
 

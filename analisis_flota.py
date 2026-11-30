@@ -2,6 +2,8 @@ import sys
 import pandas as pd
 import numpy as np
 
+from features_dataset import cargar_features
+
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
 
@@ -10,7 +12,7 @@ def analizar_flota_historica():
     try:
         df = pd.read_parquet('historico.parquet')
     except Exception:
-        df = pd.read_csv('features_historico.csv')
+        df = cargar_features()
         
     df['timestamp'] = pd.to_datetime(df['timestamp'])
     if 'capacidad' not in df.columns:

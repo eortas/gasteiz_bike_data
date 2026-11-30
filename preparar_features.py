@@ -4,6 +4,7 @@ import numpy as np
 import pandas as pd
 
 from cargar_historico import cargar_historico_completo
+from features_dataset import DIRECTORIO_FEATURES
 from obtener_meteo import obtener_meteo_historica
 from obtener_eventos import enriquecer_eventos_calendario
 
@@ -34,7 +35,8 @@ def _calcular_lags(df, columna, lags, tolerancia_min=TOLERANCIA_LAG_MIN):
         )
 
     resultado = resultado.sort_values('_orden')
-    return resultado.drop(columns=['_orden', 'timestamp']).reset_index(drop=True)
+    # Quitamos id_estacion para no duplicar la columna al concatenar con el dataset.
+    return resultado.drop(columns=['_orden', 'timestamp', 'id_estacion']).reset_index(drop=True)
 
 
 def _asegurar_meteo(df):
@@ -62,6 +64,22 @@ def _asegurar_meteo(df):
             df_meteo.to_csv(ruta, index=False)
             print(f"Guardadas {len(df_meteo)} lecturas horarias en {ruta}")
     return df_meteo
+
+
+def _guardar_features_por_mes(df_clean):
+    """Guardamos las features en particiones mensuales de Parquet comprimido.
+
+    El CSV único superaba el límite de 100 MiB por archivo de GitHub y además se
+    reescribía entero cada noche. Con particiones mensuales solo cambia el mes en
+    curso y cada archivo pesa unos pocos MB.
+    """
+    os.makedirs(DIRECTORIO_FEATURES, exist_ok=True)
+    meses = df_clean['timestamp'].dt.to_period('M')
+    for mes, particion in df_clean.groupby(meses, sort=True):
+        ruta = os.path.join(DIRECTORIO_FEATURES, f'features_{mes}.parquet')
+        particion.to_parquet(ruta, index=False, compression='snappy')
+        tamano_mb = os.path.getsize(ruta) / (1024 * 1024)
+        print(f"Guardado {ruta}: {len(particion)} filas ({tamano_mb:.1f} MB)")
 
 
 def main():
@@ -142,8 +160,9 @@ def main():
     df_clean['id_estacion'] = df_clean['id_estacion'].astype('category')
 
     print(f"Dataset de features con eventos y clima generado: {len(df_clean)} filas procesadas.")
-    df_clean.to_csv('features_historico.csv', index=False)
-    print("Guardado en features_historico.csv")
+    # Versionamos Parquet mensual comprimido: el CSV equivalente superaba el
+    # límite de 100 MiB por archivo de GitHub y bloqueaba el push del reentrenamiento.
+    _guardar_features_por_mes(df_clean)
 
 
 if __name__ == '__main__':

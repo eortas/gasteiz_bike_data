@@ -12,6 +12,7 @@ if BASE_DIR not in sys.path:
     sys.path.insert(0, BASE_DIR)
 
 from demanda import cargar_demanda_estaciones
+from features_dataset import cargar_features
 from inferencia import construir_estado_inferencia, predecir_30m
 from obtener_meteo import obtener_meteo_actual
 from obtener_mugibike_realtime import obtener_estaciones_mugibike_realtime
@@ -29,12 +30,11 @@ class handler(BaseHTTPRequestHandler):
 
             # Cargar modelo, demanda histórica y matriz de distancias
             ruta_modelo = os.path.join(BASE_DIR, 'modelo_lightgbm.joblib')
-            ruta_features = os.path.join(BASE_DIR, 'features_historico.csv')
             ruta_distancias = os.path.join(BASE_DIR, 'matriz_distancias_estaciones.csv')
             ruta_demanda = os.path.join(BASE_DIR, 'demanda_estaciones.csv')
 
             modelo = joblib.load(ruta_modelo)
-            df_features = pd.read_csv(ruta_features)
+            df_features = cargar_features(ruta_base=BASE_DIR)
             df_features['timestamp'] = pd.to_datetime(df_features['timestamp'], format='ISO8601')
             df_distancias = pd.read_csv(ruta_distancias)
             df_demanda = cargar_demanda_estaciones(ruta_demanda)

@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# CSV enorme de features: versionamos las particiones de features/*.parquet (ver features_dataset.py)
+features_historico.csv
+features_historico.parquet

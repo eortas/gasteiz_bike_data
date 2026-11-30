@@ -7,6 +7,7 @@ import joblib
 
 from config import FEATURE_COLS
 from demanda import cargar_demanda_estaciones, tabla_franja, valor_franja
+from features_dataset import cargar_features
 from inferencia import aplicar_catalogo_estaciones
 from intervenciones import resumen_intervenciones, serie_sin_intervenciones
 from priorizacion import meta_relleno, score_con_tiempo, score_destino
@@ -22,7 +23,7 @@ TIEMPO_POR_BICI_MIN = 1.5         # Minutos por cada bici (desanclar/anclar, tra
 def cargar_recursos():
     modelo = joblib.load('modelo_lightgbm.joblib')
     df_distancias = pd.read_csv('matriz_distancias_estaciones.csv')
-    df_features = pd.read_csv('features_historico.csv')
+    df_features = cargar_features()
     df_features = df_features[
         df_features['id_estacion'].astype(str).str.startswith('st_')
     ].copy()

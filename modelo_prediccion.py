@@ -8,6 +8,7 @@ from sklearn.model_selection import TimeSeriesSplit
 import joblib
 
 from config import FEATURE_COLS
+from features_dataset import cargar_features
 
 
 def _crear_modelo():
@@ -21,8 +22,8 @@ def _crear_modelo():
 
 
 def main():
-    print("Cargando dataset procesado desde features_historico.csv...")
-    df = pd.read_csv('features_historico.csv')
+    print("Cargando dataset procesado desde features_historico.parquet...")
+    df = cargar_features()
     df = df.dropna(subset=['target_bicis_30m']).reset_index(drop=True)
 
     # Ordenamos por timestamp para garantizar una división temporal real (pasado vs futuro).
