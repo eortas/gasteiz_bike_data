@@ -409,11 +409,23 @@ def ejecutar_simulacion(tiempo_base_parada=2.0, tiempo_por_bici=1.5, capacidad_f
     return resumen
 
 
+def _escalar_json(valor):
+    """Convertimos los escalares de NumPy a tipos nativos para poder escribir JSON.
+
+    Las features en Parquet traen los conteos como int16 y sus diferencias se
+    calculan en float32. `json` no serializa np.float32 (np.float64 sí, porque
+    hereda de float), así que lo pasamos por `item()`.
+    """
+    if isinstance(valor, np.generic):
+        return valor.item()
+    raise TypeError(f'Object of type {type(valor).__name__} is not JSON serializable')
+
+
 def _guardar_resumen(resumen, sufijo=''):
     df_est = resumen.pop('df_estaciones_comp')
     df_est.to_csv(f'resumen_simulacion{sufijo}_estaciones.csv', index=False)
     with open(f'resumen_simulacion{sufijo}_impacto.json', 'w', encoding='utf-8') as f:
-        json.dump(resumen, f, indent=4, ensure_ascii=False)
+        json.dump(resumen, f, indent=4, ensure_ascii=False, default=_escalar_json)
 
 
 def guardar_resumen_precalculado():
