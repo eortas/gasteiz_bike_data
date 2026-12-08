@@ -1,13 +1,13 @@
 Estación,Horas Inútil (Sin Furgoneta),Horas Inútil (Real Observada),Horas Inútil (Con ML),% Inactiva (Sin Sistema),% Inactiva (Real Observada),% Inactiva (Con ML),% Mejora (vs sin furgoneta),% Mejora (vs real)
-5 Mendizorrotza - Mendizorroza,850.2,818.5,601.8,29.38,28.28,20.8,29.2,26.5
-6 Unibertsitatea - Universidad,611.3,582.7,546.2,21.12,20.14,18.87,10.6,6.3
-12 Zabalganeko gizarte-etxea - CC Zabalgana,538.8,510.2,430.8,18.62,17.63,14.89,20.0,15.6
-10 AUO - HUA,502.9,478.8,350.5,17.38,16.55,12.11,30.3,26.8
-7 Salburuko gizarte-etxea - C.C. Salburua,500.7,459.4,424.7,17.3,15.87,14.68,15.2,7.6
-8 Tren geltokia - Estación de Tren,475.0,458.9,479.4,16.42,15.86,16.57,-0.9,-4.5
-4 Antso Jakituna - Sancho el Sabio,468.7,437.9,337.7,16.19,15.13,11.67,27.9,22.9
-9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,435.9,406.5,238.3,15.06,14.05,8.23,45.3,41.4
-11 San Martin (Udala) - Ayuntamiento San Martín,395.2,368.4,256.9,13.66,12.73,8.88,35.0,30.3
-2 Leizaola plaza - Plaza de Leizaola,343.2,311.8,336.6,11.86,10.77,11.63,1.9,-7.9
-1 Autobus geltokia - Estación de autobuses,227.0,212.8,230.0,7.84,7.35,7.95,-1.3,-8.1
-3 Ballester apezpikua - Obispo Ballester,203.2,196.6,278.9,7.02,6.79,9.64,-37.2,-41.8
+5 Mendizorrotza - Mendizorroza,855.1,822.6,598.9,29.37,28.25,20.57,30.0,27.2
+6 Unibertsitatea - Universidad,611.3,582.7,552.9,20.99,20.01,18.99,9.6,5.1
+12 Zabalganeko gizarte-etxea - CC Zabalgana,538.9,510.3,424.2,18.51,17.52,14.57,21.3,16.9
+7 Salburuko gizarte-etxea - C.C. Salburua,503.6,461.8,426.4,17.29,15.86,14.64,15.3,7.7
+10 AUO - HUA,503.0,478.8,348.1,17.28,16.44,11.95,30.8,27.3
+8 Tren geltokia - Estación de Tren,480.3,463.7,450.6,16.5,15.93,15.48,6.2,2.8
+4 Antso Jakituna - Sancho el Sabio,469.4,438.6,353.5,16.12,15.06,12.14,24.7,19.4
+9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,440.4,411.3,262.4,15.12,14.13,9.01,40.4,36.2
+11 San Martin (Udala) - Ayuntamiento San Martín,395.2,368.4,232.4,13.57,12.65,7.98,41.2,36.9
+2 Leizaola plaza - Plaza de Leizaola,344.1,312.4,334.8,11.82,10.73,11.5,2.7,-7.2
+1 Autobus geltokia - Estación de autobuses,227.0,212.8,234.0,7.8,7.31,8.04,-3.1,-9.9
+3 Ballester apezpikua - Obispo Ballester,203.9,196.6,282.9,7.0,6.75,9.72,-38.8,-43.9
