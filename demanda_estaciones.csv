@@ -1,16 +1,16 @@
 id_estacion,nombre_estacion,hora,es_finde,actividad_media,demanda_norm,salida_neta_hora
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,0,0,0.26384366,1.0,0.3359375
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,0,0,0.21889251,0.82962966,-0.265625
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,0,0,0.21433225,0.8123457,0.3359375
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,0,0,0.19283387,0.73086417,-0.0390625
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,0,0,0.1543974,0.58518517,-0.3828125
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,0,0,0.14853421,0.56296295,-0.4921875
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,0,0,0.118566774,0.4493827,0.015625
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,0,0,0.11791531,0.44691357,-0.046875
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,0,0,0.11140065,0.4222222,-0.109375
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,0,0,0.10228013,0.3876543,0.3203125
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,0,0,0.08990228,0.34074074,-0.2890625
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,0,0,0.070358306,0.26666665,0.0546875
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,0,0,0.26308987,1.0,0.3488372
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,0,0,0.21978022,0.8353808,-0.24031007
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,0,0,0.2133161,0.8108108,0.3255814
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,0,0,0.19133808,0.7272727,-0.03875969
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,0,0,0.15643181,0.5945946,-0.37209302
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,0,0,0.14996769,0.57002455,-0.48062015
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,0,0,0.11764706,0.44717443,0.015503876
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,0,0,0.11764706,0.44717443,-0.03875969
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,0,0,0.11053652,0.4201474,-0.10852713
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,0,0,0.1040724,0.39557737,0.31782946
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,0,0,0.089204915,0.33906633,-0.2868217
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,0,0,0.06981254,0.26535627,0.054263566
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,0,1,0.38683787,1.0,0.5769231
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,0,1,0.3258427,0.8423237,0.7692308
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,0,1,0.2857143,0.7385893,0.23076923
@@ -23,18 +23,18 @@ st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,0,1,0.1
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,0,1,0.11717496,0.30290458,-0.3653846
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,0,1,0.11556982,0.2987552,0.21153846
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,0,1,0.06581059,0.17012449,0.15384616
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,1,0,0.19338092,1.0,0.3488372
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,1,0,0.19013627,0.9832214,0.27131784
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,1,0,0.17391305,0.8993289,0.19379845
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,1,0,0.15184945,0.78523487,-0.25581396
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,1,0,0.13822193,0.71476513,-0.34108528
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,1,0,0.11680727,0.60402685,-0.43410853
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,1,0,0.109669045,0.56711406,-0.27906978
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,1,0,0.0908501,0.46979868,-0.054263566
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,1,0,0.08565866,0.44295302,0.03875969
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,1,0,0.0687865,0.3557047,-0.07751938
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,1,0,0.06229721,0.32214767,0.1007752
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,1,0,0.05970149,0.30872482,0.069767445
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,1,0,0.1931745,1.0,0.34615386
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,1,0,0.18866709,0.9766666,0.26923078
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,1,0,0.17256922,0.8933333,0.1923077
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,1,0,0.15196393,0.78666663,-0.26153848
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,1,0,0.13972956,0.72333336,-0.35384616
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,1,0,0.11719253,0.6066667,-0.43846154
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,1,0,0.10882164,0.56333333,-0.2769231
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,1,0,0.090792015,0.47,-0.046153847
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,1,0,0.0856407,0.44333336,0.03076923
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,1,0,0.06825499,0.35333335,-0.07692308
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,1,0,0.06181584,0.32,0.1
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,1,0,0.059884094,0.31,0.07692308
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,1,1,0.30497593,1.0,1.0384616
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,1,1,0.2680578,0.8789474,-0.5
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,1,1,0.24879615,0.81578946,0.42307693
@@ -47,18 +47,18 @@ st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,1,1,0.110754
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,1,1,0.10272873,0.3368421,0.40384614
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,1,1,0.08988764,0.29473683,0.07692308
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,1,1,0.06741573,0.22105263,-0.07692308
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,2,0,0.18211488,1.0,0.1015625
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,2,0,0.16710183,0.9175627,0.0859375
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,2,0,0.1462141,0.80286735,-0.0390625
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,2,0,0.122715406,0.6738351,-0.03125
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,2,0,0.12140992,0.6666667,-0.1328125
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,2,0,0.10052219,0.5519713,-0.140625
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,2,0,0.089425586,0.49103943,-0.03125
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,2,0,0.0848564,0.46594983,0.046875
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,2,0,0.07832898,0.43010753,-0.015625
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,2,0,0.057441253,0.3154122,-0.0703125
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,2,0,0.047650132,0.26164874,-0.0625
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,2,0,0.037206266,0.20430107,0.015625
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,2,0,0.18134715,1.0,0.1007752
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,2,0,0.16774611,0.925,0.10852713
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,2,0,0.14702073,0.8107143,-0.015503876
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,2,0,0.12305699,0.6785714,-0.046511628
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,2,0,0.12305699,0.6785714,-0.12403101
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,2,0,0.10168394,0.5607143,-0.1627907
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,2,0,0.08937824,0.49285716,-0.023255814
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,2,0,0.08419689,0.4642857,0.046511628
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,2,0,0.07772021,0.42857146,-0.015503876
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,2,0,0.05699482,0.31428573,-0.069767445
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,2,0,0.047279794,0.2607143,-0.062015504
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,2,0,0.037564766,0.20714286,0.007751938
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,2,1,0.25474682,1.0,0.59615386
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,2,1,0.22310127,0.87577647,-0.5192308
 st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,2,1,0.21044303,0.826087,-0.44230768
@@ -71,18 +71,18 @@ st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,2,1,0.10443038,0.4099379,
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,2,1,0.101265825,0.39751557,0.057692308
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,2,1,0.07436709,0.2919255,-0.01923077
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,2,1,0.07278481,0.2857143,0.01923077
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,3,0,0.1953125,1.0,0.13953489
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,3,0,0.18684895,0.95666665,0.07751938
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,3,0,0.14322917,0.73333335,0.1007752
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,3,0,0.119140625,0.61,-0.2868217
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,3,0,0.11393229,0.5833333,0.062015504
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,3,0,0.10481771,0.5366667,-0.023255814
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,3,0,0.099609375,0.51,0.031007752
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,3,0,0.09830729,0.50333333,-0.1627907
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,3,0,0.091145836,0.46666667,0.062015504
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,3,0,0.050130207,0.25666666,0.054263566
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,3,0,0.047526043,0.24333334,-0.07751938
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,3,0,0.043619793,0.22333334,-0.054263566
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,3,0,0.19509044,1.0,0.13846155
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,3,0,0.18540052,0.9503311,0.07692308
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,3,0,0.14534883,0.7450331,0.12307692
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,3,0,0.12015504,0.615894,-0.2923077
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,3,0,0.11369509,0.58278143,0.053846154
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,3,0,0.10465116,0.5364238,-0.03076923
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,3,0,0.09948321,0.50993377,-0.16923077
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,3,0,0.09883721,0.5066225,0.03076923
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,3,0,0.09108527,0.4668874,0.06923077
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,3,0,0.049741603,0.25496688,0.053846154
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,3,0,0.047803618,0.24503312,-0.07692308
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,3,0,0.045219637,0.23178807,-0.046153847
 st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,3,1,0.23557693,1.0,-0.7307692
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,3,1,0.2275641,0.9659864,-0.3846154
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,3,1,0.20512821,0.8707483,0.6730769
@@ -95,18 +95,18 @@ st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,3,1,0.104166664,0.4421768
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,3,1,0.09455128,0.40136054,0.01923077
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,3,1,0.070512824,0.29931974,0.03846154
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,3,1,0.056089744,0.23809524,0.13461539
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,4,0,0.25485122,1.0,-0.069767445
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,4,0,0.20116429,0.7893401,0.13953489
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,4,0,0.19534282,0.7664975,0.34108528
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,4,0,0.1778784,0.69796956,-0.11627907
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,4,0,0.12871927,0.5050761,-0.15503876
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,4,0,0.11836999,0.46446702,-0.3488372
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,4,0,0.09249677,0.3629442,-0.08527132
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,4,0,0.086028464,0.33756348,-0.069767445
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,4,0,0.075679176,0.29695433,-0.031007752
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,4,0,0.06338939,0.24873097,0.03875969
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,4,0,0.044631306,0.17512691,-0.07751938
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,4,0,0.03751617,0.14720812,-0.007751938
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,4,0,0.25417203,1.0,-0.07692308
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,4,0,0.20218228,0.7954545,0.15384616
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,4,0,0.1944801,0.7651515,0.33846155
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,4,0,0.17907573,0.7045454,-0.13076924
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,4,0,0.1283697,0.5050505,-0.15384616
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,4,0,0.11810013,0.46464646,-0.35384616
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,4,0,0.091784336,0.36111107,-0.08461539
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,4,0,0.0872914,0.34343433,-0.092307694
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,4,0,0.075738125,0.29797977,-0.03846154
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,4,0,0.062901154,0.24747473,0.03846154
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,4,0,0.044929396,0.17676766,-0.08461539
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,4,0,0.03915276,0.1540404,0.0
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,4,1,0.3028846,1.0,-0.8076923
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,4,1,0.24358974,0.80423284,0.8269231
 st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,4,1,0.20673077,0.6825397,-0.53846157
@@ -119,18 +119,18 @@ st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,4,1,0.08012821,0.26455027
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,4,1,0.072115384,0.23809524,0.30769232
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,4,1,0.0625,0.20634921,-0.25
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,4,1,0.040064104,0.13227513,0.1923077
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,5,0,0.1609567,1.0,-0.046511628
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,5,0,0.14738204,0.91566265,-0.4496124
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,5,0,0.14608921,0.9076305,0.015503876
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,5,0,0.13251455,0.8232932,-0.023255814
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,5,0,0.11700065,0.7269076,0.18604651
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,5,0,0.113768585,0.7068273,0.0
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,5,0,0.09631545,0.59839356,-0.007751938
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,5,0,0.07756949,0.48192772,0.27131784
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,5,0,0.06851972,0.4257028,0.13953489
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,5,0,0.06205559,0.38554215,0.24031007
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,5,0,0.04848093,0.3012048,-0.023255814
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,5,0,0.04266322,0.26506025,0.17054264
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,5,0,0.1603592,1.0,-0.03846154
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,5,0,0.1481719,0.92399997,-0.45384616
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,5,0,0.14496472,0.90400004,0.015384615
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,5,0,0.13277742,0.828,-0.015384615
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,5,0,0.1167415,0.728,0.1923077
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,5,0,0.11481719,0.71599996,-0.0076923077
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,5,0,0.09813983,0.612,0.0
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,5,0,0.07889673,0.492,0.24615385
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,5,0,0.06863374,0.42800003,0.13846155
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,5,0,0.063502245,0.396,0.26153848
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,5,0,0.048107762,0.3,-0.023076924
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,5,0,0.044259142,0.27600002,0.1923077
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,5,1,0.24839744,1.0,-0.07692308
 st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,5,1,0.20833333,0.83870965,-0.42307693
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,5,1,0.16185898,0.6516129,0.42307693
@@ -143,18 +143,18 @@ st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,5,1,0.059294872,0.238
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,5,1,0.056089744,0.22580644,0.13461539
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,5,1,0.040064104,0.16129033,-0.15384616
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,5,1,0.035256412,0.14193548,0.17307693
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,6,0,0.22279793,1.0,-0.85271317
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,6,0,0.20725389,0.9302326,0.39534885
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,6,0,0.17551814,0.7877907,0.5116279
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,6,0,0.16839378,0.7558139,0.13953489
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,6,0,0.15349741,0.6889535,-0.11627907
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,6,0,0.12823834,0.5755814,0.13953489
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,6,0,0.083549224,0.375,0.031007752
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,6,0,0.07707254,0.34593022,0.031007752
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,6,0,0.06865285,0.30813953,0.007751938
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,6,0,0.050518136,0.22674419,0.093023255
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,6,0,0.04857513,0.21802326,0.069767445
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,6,0,0.034326427,0.15406977,-0.015503876
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,6,0,0.22365038,1.0,-0.85384613
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,6,0,0.21015424,0.9396552,0.43076923
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,6,0,0.17673522,0.7902299,0.50769234
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,6,0,0.16773778,0.75,0.13076924
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,6,0,0.15231362,0.68103445,-0.115384616
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,6,0,0.12982005,0.5804598,0.12307692
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,6,0,0.08483291,0.37931037,0.03846154
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,6,0,0.077120826,0.3448276,0.03076923
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,6,0,0.06812339,0.3045977,0.0076923077
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,6,0,0.050128534,0.22413793,0.092307694
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,6,0,0.048200514,0.21551725,0.06923077
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,6,0,0.034061696,0.15229885,-0.015384615
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,6,1,0.25811687,1.0,-0.17307693
 st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,6,1,0.2159091,0.83647805,-0.25
 st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,6,1,0.18019481,0.69811326,-0.01923077
@@ -167,18 +167,18 @@ st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,6,1,0.051948
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,6,1,0.048701297,0.18867925,-0.057692308
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,6,1,0.04707792,0.18238994,0.09615385
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,6,1,0.03409091,0.13207549,0.21153846
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,7,0,0.30494148,1.0,-0.054263566
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,7,0,0.2119636,0.69509596,0.062015504
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,7,0,0.2113134,0.6929638,0.03875969
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,7,0,0.20676203,0.6780384,0.093023255
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,7,0,0.1710013,0.5607676,0.43410853
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,7,0,0.1592978,0.5223881,0.023255814
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,7,0,0.13589077,0.445629,0.0
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,7,0,0.096879065,0.31769723,-0.015503876
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,7,0,0.083875164,0.27505332,-0.093023255
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,7,0,0.06827048,0.2238806,-0.007751938
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,7,0,0.06306892,0.20682302,-0.2015504
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,7,0,0.04876463,0.15991472,-0.015503876
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,7,0,0.30387098,1.0,-0.03846154
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,7,0,0.21161291,0.6963907,0.046153847
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,7,0,0.20967741,0.6900212,0.03846154
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,7,0,0.20580645,0.67728233,0.1
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,7,0,0.17225806,0.566879,0.43076923
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,7,0,0.16129032,0.53078556,0.015384615
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,7,0,0.13870968,0.4564756,-0.0076923077
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,7,0,0.09677419,0.3184713,-0.023076924
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,7,0,0.08322581,0.27388534,-0.092307694
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,7,0,0.06774194,0.22292994,-0.0076923077
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,7,0,0.062580645,0.20594479,-0.2
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,7,0,0.048387095,0.15923566,-0.015384615
 st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,7,1,0.29373997,1.0,0.5
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,7,1,0.2776886,0.9453551,0.01923077
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,7,1,0.1845907,0.6284153,-0.1923077
@@ -191,18 +191,18 @@ st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,7,1,0.05457464,0.1857
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,7,1,0.046548955,0.15846993,-0.01923077
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,7,1,0.046548955,0.15846993,-0.03846154
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,7,1,0.017656501,0.06010929,-0.01923077
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,8,0,0.27813712,1.0,0.3255814
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,8,0,0.21086675,0.75813955,0.4108527
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,8,0,0.19210866,0.69069767,0.72868216
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,8,0,0.18887451,0.67906976,0.1007752
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,8,0,0.18111254,0.6511628,-0.5968992
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,8,0,0.17399742,0.62558144,-0.11627907
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,8,0,0.14877102,0.53488374,0.5968992
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,8,0,0.1377749,0.49534884,0.70542634
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,8,0,0.13518758,0.48604652,0.4108527
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,8,0,0.12354463,0.44418606,-0.58914727
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,8,0,0.11772316,0.42325583,-0.24806201
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,8,0,0.09120311,0.327907,-0.13178295
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,8,0,0.27663672,1.0,0.31538463
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,8,0,0.20988446,0.75870067,0.41538462
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,8,0,0.19127086,0.6914153,0.7307692
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,8,0,0.18998717,0.68677497,0.06923077
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,8,0,0.18164313,0.6566125,-0.61538464
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,8,0,0.17265725,0.6241299,-0.115384616
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,8,0,0.15275995,0.5522042,0.63846153
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,8,0,0.13671373,0.49419948,0.7
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,8,0,0.13478819,0.48723894,0.41538462
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,8,0,0.12259307,0.44315544,-0.5846154
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,8,0,0.11681643,0.42227378,-0.24615385
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,8,0,0.09114249,0.32946634,-0.13076924
 st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,8,1,0.33653846,1.0,1.6923077
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,8,1,0.24358974,0.72380954,-0.32692307
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,8,1,0.17788461,0.5285714,0.6923077
@@ -215,18 +215,18 @@ st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,8,1,0.0
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,8,1,0.09294872,0.2761905,-0.61538464
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,8,1,0.084935896,0.25238094,0.07692308
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,8,1,0.060897436,0.18095239,-0.15384616
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,9,0,0.27976578,1.0,-0.08527132
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,9,0,0.2732596,0.97674423,-0.86821705
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,9,0,0.24398178,0.87209296,0.6744186
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,9,0,0.21665582,0.7744186,0.093023255
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,9,0,0.1724138,0.61627907,-0.29457363
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,9,0,0.17111255,0.6116279,0.78294575
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,9,0,0.15289526,0.54651165,-0.27131784
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,9,0,0.13402733,0.47906977,-0.68992245
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,9,0,0.11190631,0.4,0.21705426
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,9,0,0.09954457,0.35581395,-0.2868217
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,9,0,0.09108653,0.32558137,0.1627907
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,9,0,0.06961614,0.24883722,0.23255815
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,9,0,0.27759844,1.0,-0.08461539
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,9,0,0.27114266,0.9767442,-0.86153847
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,9,0,0.24273725,0.8744186,0.6769231
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,9,0,0.21562298,0.7767442,0.08461539
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,9,0,0.17495158,0.6302326,0.83076924
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,9,0,0.17107812,0.61627907,-0.2923077
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,9,0,0.15171078,0.54651165,-0.26923078
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,9,0,0.1336346,0.48139533,-0.6923077
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,9,0,0.114912845,0.41395348,0.25384617
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,9,0,0.098773405,0.35581398,-0.2846154
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,9,0,0.09167205,0.33023256,0.16153847
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,9,0,0.071013555,0.25581396,0.23846154
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,9,1,0.20545746,1.0,0.17307693
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,9,1,0.20385233,0.9921875,-0.90384614
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,9,1,0.18619582,0.90625,-0.32692307
@@ -239,18 +239,18 @@ st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,9,1,0.123595
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,9,1,0.12038523,0.5859375,-0.53846157
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,9,1,0.08025682,0.390625,0.0
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,9,1,0.07865169,0.38281253,-0.32692307
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,10,0,0.2521452,1.0,-0.4883721
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,10,0,0.24026403,0.95287967,-0.41860464
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,10,0,0.21584159,0.85602105,0.08527132
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,10,0,0.21122113,0.83769643,0.35658914
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,10,0,0.14191419,0.5628272,0.054263566
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,10,0,0.12475248,0.49476442,0.0
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,10,0,0.119471945,0.473822,0.27906978
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,10,0,0.106930695,0.4240838,-0.046511628
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,10,0,0.09636964,0.382199,-0.10852713
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,10,0,0.09174918,0.36387438,0.093023255
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,10,0,0.07986799,0.31675395,0.007751938
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,10,0,0.06138614,0.24345551,0.069767445
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,10,0,0.2504918,1.0,-0.4883721
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,10,0,0.23934427,0.95549744,-0.4108527
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,10,0,0.21639344,0.8638744,0.10852713
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,10,0,0.2104918,0.84031415,0.3488372
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,10,0,0.14229508,0.56806284,0.054263566
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,10,0,0.123934425,0.49476442,0.0
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,10,0,0.119344264,0.4764398,0.2868217
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,10,0,0.10819672,0.4319372,-0.03875969
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,10,0,0.09704918,0.38743454,-0.10852713
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,10,0,0.09114754,0.36387435,0.093023255
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,10,0,0.079344265,0.31675395,0.007751938
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,10,0,0.060983606,0.2434555,0.069767445
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,10,1,0.24797407,1.0,-0.09615385
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,10,1,0.2382496,0.9607843,0.25
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,10,1,0.20421393,0.82352936,-0.25
@@ -263,18 +263,18 @@ st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,10,1,0.
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,10,1,0.09400324,0.37908494,-0.17307693
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,10,1,0.0923825,0.37254903,0.1923077
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,10,1,0.045380875,0.18300654,0.07692308
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,11,0,0.25148514,1.0,0.24031007
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,11,0,0.22574258,0.89763784,0.29457363
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,11,0,0.18745874,0.7454068,-0.11627907
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,11,0,0.17821783,0.7086615,-0.29457363
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,11,0,0.11023102,0.43832022,0.03875969
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,11,0,0.11023102,0.43832022,0.18604651
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,11,0,0.10759076,0.42782152,-0.07751938
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,11,0,0.104290426,0.41469815,0.062015504
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,11,0,0.10231023,0.40682417,0.10852713
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,11,0,0.07986799,0.31758532,0.13953489
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,11,0,0.053465348,0.21259844,0.03875969
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,11,0,0.04818482,0.19160107,0.10852713
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,11,0,0.25016373,1.0,0.24615385
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,11,0,0.22527832,0.9005235,0.2769231
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,11,0,0.18729535,0.748691,-0.1
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,11,0,0.17681728,0.70680624,-0.2923077
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,11,0,0.11132941,0.44502616,0.16923077
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,11,0,0.11001965,0.43979055,0.03076923
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,11,0,0.107400134,0.42931935,-0.06923077
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,11,0,0.104780614,0.41884813,0.06153846
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,11,0,0.10281598,0.41099474,0.092307694
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,11,0,0.08120498,0.3246073,0.12307692
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,11,0,0.053045187,0.21204187,0.03846154
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,11,0,0.048461035,0.19371727,0.1
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,11,1,0.22204214,1.0,0.057692308
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,11,1,0.21880065,0.98540145,0.23076923
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,11,1,0.21717991,0.9781022,0.17307693
@@ -287,18 +287,18 @@ st_d4sl14gvnoqc739efed0,10 AUO - HUA,11,1,0.09724473,0.43795618,0.3846154
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,11,1,0.09724473,0.43795618,0.15384616
 st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,11,1,0.07941653,0.3576642,0.01923077
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,11,1,0.06482982,0.2919708,-0.01923077
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,12,0,0.27172503,1.0,0.20930232
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,12,0,0.2302205,0.8472554,-0.13178295
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,12,0,0.22503242,0.82816225,0.18604651
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,12,0,0.20557718,0.7565633,0.31007752
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,12,0,0.13748379,0.5059666,0.093023255
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,12,0,0.11738002,0.4319809,0.17829457
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,12,0,0.112840466,0.41527447,0.1627907
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,12,0,0.10959792,0.4033413,-0.007751938
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,12,0,0.101167314,0.37231505,0.054263566
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,12,0,0.086251624,0.31742245,0.15503876
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,12,0,0.06809338,0.25059664,-0.10852713
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,12,0,0.059662774,0.2195704,-0.007751938
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,12,0,0.27027026,1.0,0.2
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,12,0,0.22844273,0.84523815,-0.13076924
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,12,0,0.22393823,0.8285715,0.17692308
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,12,0,0.2039897,0.75476193,0.30769232
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,12,0,0.13642214,0.50476193,0.092307694
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,12,0,0.11776062,0.4357143,0.18461539
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,12,0,0.11196911,0.41428575,0.16153847
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,12,0,0.10939511,0.4047619,0.0
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,12,0,0.101029605,0.37380955,0.06153846
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,12,0,0.086229086,0.31904763,0.16153847
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,12,0,0.06821107,0.25238097,-0.1
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,12,0,0.05920206,0.21904764,-0.0076923077
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,12,1,0.27580646,1.0,-0.07692308
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,12,1,0.23387097,0.8479532,-0.03846154
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,12,1,0.23387097,0.8479532,0.40384614
@@ -311,18 +311,18 @@ st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,12,1,0.
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,12,1,0.08387097,0.30409357,0.0
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,12,1,0.07258064,0.26315787,-0.13461539
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,12,1,0.07096774,0.25730994,0.07692308
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,13,0,0.2644951,1.0,-0.1007752
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,13,0,0.22149837,0.83743846,0.069767445
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,13,0,0.19934854,0.75369465,-0.015503876
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,13,0,0.17263843,0.65270936,-0.23255815
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,13,0,0.11921824,0.4507389,0.023255814
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,13,0,0.118566774,0.44827586,0.015503876
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,13,0,0.11335505,0.42857143,0.08527132
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,13,0,0.10814332,0.408867,-0.17829457
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,13,0,0.1009772,0.3817734,0.24806201
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,13,0,0.09381107,0.3546798,-0.093023255
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,13,0,0.08729642,0.33004928,-0.17054264
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,13,0,0.07296417,0.27586207,-0.18604651
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,13,0,0.2650291,1.0,-0.08461539
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,13,0,0.22171946,0.83658534,0.07692308
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,13,0,0.1978022,0.7463414,-0.015384615
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,13,0,0.17323853,0.6536585,-0.23846154
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,13,0,0.118939884,0.44878048,0.03076923
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,13,0,0.11764706,0.4439024,0.015384615
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,13,0,0.113768585,0.42926827,0.06923077
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,13,0,0.108597286,0.4097561,-0.1923077
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,13,0,0.10148675,0.38292682,0.24615385
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,13,0,0.09631545,0.36341462,-0.07692308
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,13,0,0.08726568,0.32926828,-0.17692308
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,13,0,0.073044606,0.27560976,-0.17692308
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,13,1,0.27170417,1.0,-0.3846154
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,13,1,0.26205787,0.9644971,0.5576923
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,13,1,0.25080386,0.923077,-0.17307693
@@ -335,18 +335,18 @@ st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,13,1,0.106109
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,13,1,0.09967846,0.36686394,-0.01923077
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,13,1,0.096463025,0.3550296,0.17307693
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,13,1,0.07717042,0.28402367,-0.115384616
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,14,0,0.3267974,1.0,0.2421875
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,14,0,0.275817,0.84400004,-0.53125
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,14,0,0.2653595,0.81200004,0.9140625
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,14,0,0.21176471,0.648,-0.484375
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,14,0,0.16209151,0.496,-0.34375
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,14,0,0.15816994,0.484,0.0625
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,14,0,0.13333334,0.40800002,0.171875
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,14,0,0.13267975,0.40600002,-0.0703125
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,14,0,0.13267975,0.40600002,0.015625
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,14,0,0.11503268,0.352,-0.2109375
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,14,0,0.103267975,0.31599998,-0.4609375
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,14,0,0.09934641,0.304,0.3671875
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,14,0,0.32555124,1.0,0.24031007
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,14,0,0.2769131,0.8505976,-0.51937985
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,14,0,0.26653695,0.81872505,0.9147287
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,14,0,0.21141374,0.6494023,-0.48062015
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,14,0,0.16277562,0.5,-0.36434108
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,14,0,0.15758754,0.4840637,0.069767445
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,14,0,0.13359274,0.41035855,0.17054264
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,14,0,0.13294423,0.4083665,-0.07751938
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,14,0,0.13294423,0.4083665,0.023255814
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,14,0,0.11673152,0.35856572,-0.20930232
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,14,0,0.10246433,0.31474102,0.37984496
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,14,0,0.10246433,0.31474102,-0.45736435
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,14,1,0.25801283,1.0,-0.25
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,14,1,0.25641027,0.99378884,0.32692307
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,14,1,0.25480768,0.98757756,0.15384616
@@ -359,18 +359,18 @@ st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,14,1,0.09455128,0.36
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,14,1,0.08974359,0.3478261,-0.44230768
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,14,1,0.08173077,0.31677017,0.01923077
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,14,1,0.08012821,0.310559,-0.057692308
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,15,0,0.3026745,1.0,0.069767445
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,15,0,0.28310502,0.93534476,-0.10852713
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,15,0,0.2648402,0.875,0.48062015
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,15,0,0.21787345,0.7198276,0.24806201
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,15,0,0.15981735,0.5280172,-0.8914729
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,15,0,0.14285715,0.47198278,0.37209302
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,15,0,0.13568167,0.44827586,0.13953489
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,15,0,0.1324201,0.4375,0.015503876
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,15,0,0.12524462,0.4137931,-0.15503876
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,15,0,0.12263536,0.4051724,0.19379845
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,15,0,0.097195044,0.32112068,-0.21705426
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,15,0,0.07371168,0.24353448,-0.25581396
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,15,0,0.30420712,1.0,0.06923077
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,15,0,0.28090614,0.9234042,-0.10769231
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,15,0,0.26666668,0.8765958,0.47692308
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,15,0,0.21747573,0.71489364,0.23076923
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,15,0,0.16245955,0.5340426,-0.9
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,15,0,0.14563107,0.47872344,0.36153847
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,15,0,0.13527508,0.44468087,0.14615385
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,15,0,0.13139158,0.4319149,0.015384615
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,15,0,0.12686084,0.41702127,-0.13846155
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,15,0,0.12427185,0.40851066,0.18461539
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,15,0,0.09644013,0.31702128,-0.21538462
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,15,0,0.07378641,0.24255319,-0.24615385
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,15,1,0.23878205,1.0,0.1923077
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,15,1,0.21955128,0.9194631,-0.17307693
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,15,1,0.21314102,0.89261746,-0.53846157
@@ -383,18 +383,18 @@ st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,15,1,0.104166664,0.4
 st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,15,1,0.09615385,0.40268457,-0.1923077
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,15,1,0.07532051,0.31543624,-0.07692308
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,15,1,0.07371795,0.30872485,-0.03846154
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,16,0,0.26506805,1.0,0.054263566
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,16,0,0.23395982,0.8826406,0.33333334
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,16,0,0.21646143,0.8166259,0.15503876
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,16,0,0.20479585,0.77261615,0.25581396
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,16,0,0.12961763,0.48899755,0.20930232
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,16,0,0.12767336,0.48166257,0.08527132
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,16,0,0.11860013,0.44743276,0.069767445
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,16,0,0.11730395,0.44254276,0.069767445
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,16,0,0.11276734,0.42542788,0.1007752
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,16,0,0.08619572,0.32518336,0.1007752
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,16,0,0.08360337,0.3154034,-0.062015504
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,16,0,0.078418665,0.2958435,-0.27906978
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,16,0,0.2643087,1.0,0.053846154
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,16,0,0.23344052,0.8832117,0.33076924
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,16,0,0.21607716,0.8175182,0.16923077
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,16,0,0.20385852,0.7712895,0.26153848
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,16,0,0.13054663,0.4939173,0.06923077
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,16,0,0.12926045,0.48905107,0.20769231
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,16,0,0.11961415,0.45255473,0.08461539
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,16,0,0.117041804,0.44282237,0.06153846
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,16,0,0.11318328,0.42822385,0.1
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,16,0,0.08553055,0.32360098,0.1
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,16,0,0.08360129,0.3163017,-0.06153846
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,16,0,0.077813506,0.29440388,-0.2769231
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,16,1,0.26324236,1.0,0.34615386
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,16,1,0.2552167,0.9695122,0.34615386
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,16,1,0.2552167,0.9695122,0.23076923
@@ -407,18 +407,18 @@ st_d4sl14gvnoqc739efed0,10 AUO - HUA,16,1,0.099518456,0.37804878,0.09615385
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,16,1,0.09309791,0.35365853,0.07692308
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,16,1,0.083467096,0.3170732,0.13461539
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,16,1,0.07865169,0.2987805,0.057692308
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,17,0,0.26412615,1.0,0.069767445
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,17,0,0.25821286,0.9776119,-0.1007752
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,17,0,0.25689882,0.9726368,0.054263566
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,17,0,0.25164258,0.9527363,0.0
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,17,0,0.16162944,0.6119403,0.17829457
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,17,0,0.1498029,0.5671642,0.03875969
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,17,0,0.13797635,0.52238804,0.34108528
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,17,0,0.1261498,0.47761193,-0.023255814
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,17,0,0.12089356,0.45771143,0.14728682
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,17,0,0.11169514,0.42288557,0.2635659
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,17,0,0.109724045,0.4154229,0.046511628
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,17,0,0.1064389,0.40298507,-0.3255814
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,17,0,0.26336375,1.0,0.06923077
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,17,0,0.25749674,0.9777228,-0.1
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,17,0,0.25619295,0.9727723,0.03846154
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,17,0,0.2522816,0.9579208,-0.0076923077
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,17,0,0.16101696,0.6113862,0.16923077
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,17,0,0.14863104,0.56435645,0.03846154
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,17,0,0.1375489,0.52227724,0.33076924
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,17,0,0.12516297,0.47524753,-0.023076924
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,17,0,0.11994785,0.45544556,0.14615385
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,17,0,0.112777054,0.42821783,0.26923078
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,17,0,0.11016949,0.41831684,0.06153846
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,17,0,0.10560626,0.4009901,-0.32307693
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,17,1,0.30608973,1.0,0.23076923
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,17,1,0.30128205,0.9842932,-0.09615385
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,17,1,0.27564102,0.9005236,0.07692308
@@ -431,18 +431,18 @@ st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,17,1,0.120192
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,17,1,0.11378205,0.37172776,0.30769232
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,17,1,0.09615385,0.31413615,-0.09615385
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,17,1,0.07532051,0.2460733,-0.057692308
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,18,0,0.30738786,1.0,0.031007752
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,18,0,0.3060686,0.99570817,-0.08527132
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,18,0,0.26253298,0.8540773,0.17829457
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,18,0,0.2519789,0.81974256,0.0
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,18,0,0.17810026,0.5793991,0.20930232
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,18,0,0.17546174,0.57081544,0.20930232
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,18,0,0.16688654,0.54291844,-0.3255814
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,18,0,0.13522427,0.43991414,0.062015504
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,18,0,0.13324538,0.4334764,0.03875969
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,18,0,0.12730871,0.4141631,0.34108528
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,18,0,0.124010555,0.40343347,0.19379845
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,18,0,0.10686016,0.3476395,0.093023255
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,18,0,0.30628273,1.0,-0.092307694
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,18,0,0.30562827,0.99786323,0.023076924
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,18,0,0.26243454,0.8568376,0.16923077
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,18,0,0.25196335,0.82264954,0.023076924
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,18,0,0.17931937,0.5854701,0.22307692
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,18,0,0.17670158,0.5769231,0.2
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,18,0,0.16557592,0.5405983,-0.32307693
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,18,0,0.13547121,0.4423077,0.053846154
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,18,0,0.13350785,0.4358974,0.03846154
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,18,0,0.1276178,0.4166667,0.33846155
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,18,0,0.12303665,0.4017094,0.1923077
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,18,0,0.10798429,0.3525641,0.07692308
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,18,1,0.2996795,1.0,0.03846154
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,18,1,0.28365386,0.9465241,0.42307693
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,18,1,0.2724359,0.90909094,-0.5
@@ -455,18 +455,18 @@ st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,18,1,0.10576923,0.35
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,18,1,0.09455128,0.315508,0.057692308
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,18,1,0.088141024,0.29411763,-0.03846154
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,18,1,0.07852564,0.2620321,-0.03846154
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,19,0,0.3178808,1.0,-0.03125
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,19,0,0.31324503,0.9854166,-0.3125
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,19,0,0.30993378,0.97499996,0.1171875
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,19,0,0.26622516,0.8374999,-0.046875
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,19,0,0.16821192,0.52916664,0.1875
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,19,0,0.1615894,0.50833327,0.1015625
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,19,0,0.14039735,0.44166666,-0.0625
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,19,0,0.13907285,0.4375,0.5390625
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,19,0,0.12317881,0.3875,-0.03125
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,19,0,0.1205298,0.37916663,-0.109375
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,19,0,0.1205298,0.37916663,-0.046875
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,19,0,0.113907285,0.35833332,0.0546875
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,19,0,0.31668857,1.0,-0.046511628
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,19,0,0.31143233,0.9834025,-0.31007752
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,19,0,0.30814716,0.973029,0.10852713
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,19,0,0.26478317,0.83609957,-0.054263566
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,19,0,0.16754271,0.52904564,0.17829457
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,19,0,0.16162944,0.5103735,0.11627907
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,19,0,0.1392904,0.43983403,-0.062015504
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,19,0,0.13797635,0.43568465,0.53488374
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,19,0,0.12220762,0.38589212,-0.031007752
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,19,0,0.12089356,0.38174275,-0.062015504
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,19,0,0.12023653,0.37966806,-0.11627907
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,19,0,0.11366623,0.35892117,0.062015504
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,19,1,0.33601287,1.0,-0.115384616
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,19,1,0.31511253,0.937799,0.01923077
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,19,1,0.29581994,0.8803828,-0.63461536
@@ -479,18 +479,18 @@ st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,19,1,0.1318328
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,19,1,0.11414791,0.33971292,0.15384616
 st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,19,1,0.11254019,0.3349282,0.115384616
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,19,1,0.11093248,0.33014354,0.09615385
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,20,0,0.361422,1.0,-0.4140625
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,20,0,0.29756418,0.8233151,-0.0703125
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,20,0,0.2909809,0.80510014,-0.0546875
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,20,0,0.25345623,0.70127505,0.203125
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,20,0,0.15865701,0.43897995,0.125
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,20,0,0.15075707,0.417122,-0.140625
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,20,0,0.13034892,0.36065575,0.0234375
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,20,0,0.11915734,0.32969034,0.1640625
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,20,0,0.11849901,0.32786885,0.0546875
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,20,0,0.113890715,0.31511837,-0.234375
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,20,0,0.11191574,0.3096539,-0.0625
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,20,0,0.10928242,0.30236793,-0.125
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,20,0,0.35858914,1.0,-0.4108527
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,20,0,0.2965382,0.8269581,-0.08527132
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,20,0,0.29196602,0.8142077,-0.07751938
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,20,0,0.25538865,0.7122041,0.17054264
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,20,0,0.1626388,0.45355192,0.17054264
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,20,0,0.15153494,0.42258653,-0.14728682
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,20,0,0.13063358,0.36429876,0.03875969
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,20,0,0.118876554,0.33151186,0.062015504
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,20,0,0.118223384,0.32969037,0.1627907
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,20,0,0.11495754,0.3205829,-0.24031007
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,20,0,0.112344876,0.3132969,-0.046511628
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,20,0,0.10907903,0.30418944,-0.13178295
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,20,1,0.3484603,1.0,0.23076923
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,20,1,0.3176661,0.9116279,-0.13461539
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,20,1,0.31118315,0.8930233,-0.21153846
@@ -503,18 +503,18 @@ st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,20,1,0.115072936,0.330232
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,20,1,0.11345219,0.3255814,0.0
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,20,1,0.10048623,0.2883721,0.15384616
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,20,1,0.09724473,0.27906978,-0.09615385
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,21,0,0.31845436,1.0,0.0390625
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,21,0,0.2991339,0.9393305,0.078125
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,21,0,0.25649568,0.8054394,-0.15625
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,21,0,0.23584276,0.74058574,-0.0625
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,21,0,0.15189873,0.47698745,-0.5078125
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,21,0,0.14257161,0.44769874,-0.1640625
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,21,0,0.13724184,0.43096235,-0.203125
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,21,0,0.1212525,0.38075316,0.3046875
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,21,0,0.117255166,0.36820087,0.0078125
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,21,0,0.10726183,0.3368201,0.0546875
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,21,0,0.09793471,0.3075314,-0.28125
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,21,0,0.086608924,0.27196652,0.1875
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,21,0,0.31791145,1.0,0.046511628
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,21,0,0.29874423,0.93970895,0.1007752
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,21,0,0.25512227,0.80249476,-0.14728682
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,21,0,0.23727693,0.7463617,-0.1007752
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,21,0,0.15135492,0.47609144,-0.5116279
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,21,0,0.14474554,0.45530146,-0.17054264
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,21,0,0.1374752,0.43243238,-0.21705426
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,21,0,0.120290816,0.37837836,0.30232558
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,21,0,0.118308,0.37214136,0.015503876
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,21,0,0.10773298,0.33887732,0.03875969
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,21,0,0.09980172,0.31392932,-0.27906978
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,21,0,0.08658295,0.27234927,0.19379845
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,21,1,0.35416666,1.0,-0.59615386
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,21,1,0.3349359,0.9457014,-0.78846157
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,21,1,0.30929488,0.87330323,0.8269231
@@ -527,18 +527,18 @@ st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,21,1,0.1298077,0.366
 st_d4sl14gvnoqc739efed0,10 AUO - HUA,21,1,0.104166664,0.29411766,-0.30769232
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,21,1,0.08974359,0.25339368,0.057692308
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,21,1,0.068910256,0.19457014,-0.26923078
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,22,0,0.34304637,1.0,0.7480315
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,22,0,0.27218544,0.7934363,-0.503937
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,22,0,0.25364238,0.7393822,0.496063
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,22,0,0.2423841,0.7065637,0.6456693
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,22,0,0.14039735,0.4092664,-0.26771653
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,22,0,0.1370861,0.3996139,-0.39370078
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,22,0,0.13245033,0.38610035,-0.32283464
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,22,0,0.13245033,0.38610035,0.07874016
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,22,0,0.13178807,0.38416985,-0.047244094
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,22,0,0.116556294,0.33976835,-0.12598425
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,22,0,0.09072848,0.26447874,0.16535433
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,22,0,0.06622516,0.19305018,0.07874016
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,22,0,0.34296978,1.0,0.7578125
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,22,0,0.27135348,0.79118776,-0.5078125
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,22,0,0.25361368,0.7394636,0.5078125
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,22,0,0.2411301,0.70306516,0.6484375
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,22,0,0.14388962,0.41954023,-0.2734375
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,22,0,0.13731931,0.4003831,-0.3984375
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,22,0,0.1327201,0.38697317,-0.3203125
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,22,0,0.1327201,0.38697317,0.0625
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,22,0,0.13206308,0.38505748,-0.046875
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,22,0,0.11563732,0.33716476,-0.125
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,22,0,0.09001314,0.2624521,0.1640625
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,22,0,0.06570302,0.19157088,0.078125
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,22,1,0.31891027,1.0,0.42307693
 st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,22,1,0.31089744,0.9748743,1.0192307
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,22,1,0.30128205,0.94472355,0.63461536
@@ -551,18 +551,18 @@ st_d4sl14gvnoqc739efed0,10 AUO - HUA,22,1,0.10737179,0.3366834,0.01923077
 st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,22,1,0.09615385,0.30150753,-0.057692308
 st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,22,1,0.083333336,0.26130652,0.13461539
 st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,22,1,0.08012821,0.2512563,0.0
-st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,23,0,0.30597505,1.0,0.3671875
-st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,23,0,0.25016415,0.81759655,-0.328125
-st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,23,0,0.23768876,0.776824,0.1875
-st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,23,0,0.22455679,0.73390555,0.5390625
-st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,23,0,0.18319108,0.59871244,-0.515625
-st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,23,0,0.13394617,0.43776825,-0.25
-st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,23,0,0.12934996,0.42274678,-0.1875
-st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,23,0,0.12803677,0.41845492,0.1328125
-st_d4sl14gvnoqc739efed0,10 AUO - HUA,23,0,0.12475377,0.4077253,-0.140625
-st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,23,0,0.11753119,0.38412017,-0.0546875
-st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,23,0,0.079448454,0.25965664,0.171875
-st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,23,0,0.06500328,0.21244635,0.1328125
+st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,23,0,0.3061889,1.0,0.3488372
+st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,23,0,0.2495114,0.81489366,-0.34108528
+st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,23,0,0.23713355,0.7744681,0.18604651
+st_d4sl1494gpvs73agno80,1 Autobus geltokia - Estación de autobuses,23,0,0.2267101,0.7404256,0.5813953
+st_d4sl14gvnoqc739efea0,7 Salburuko gizarte-etxea - C.C. Salburua,23,0,0.18371336,0.6,-0.51937985
+st_d4sl14h4gpvs73agnodg,6 Unibertsitatea - Universidad,23,0,0.13550489,0.44255322,-0.2635659
+st_d4sl14gvnoqc739efebg,9 Ibaiondoko gizarte-etxea - C.C. Ibaiondo,23,0,0.12833877,0.41914898,-0.18604651
+st_d4sl14p4gpvs73agnoi0,11 San Martin (Udala) - Ayuntamiento San Martín,23,0,0.12703583,0.41489363,0.13178295
+st_d4sl14gvnoqc739efed0,10 AUO - HUA,23,0,0.12508143,0.40851066,-0.13953489
+st_d51sccd4faec738epl3g,12 Zabalganeko gizarte-etxea - CC Zabalgana,23,0,0.116612375,0.38085106,-0.054263566
+st_d7p43v8g4a6c73a823dg,8 Tren geltokia - Estación de Tren,23,0,0.07882736,0.25744683,0.17054264
+st_d4sl14gvnoqc739efe8g,5 Mendizorrotza - Mendizorroza,23,0,0.06449512,0.21063831,0.13178295
 st_d4sl14emk29c73efcpf0,2 Leizaola plaza - Plaza de Leizaola,23,1,0.31350482,1.0,0.3846154
 st_d4sl14d0ol7c73bfvs4g,4 Antso Jakituna - Sancho el Sabio,23,1,0.29581994,0.94358975,0.44230768
 st_d4sl14ffimdc73fprpdg,3 Ballester apezpikua - Obispo Ballester,23,1,0.25080386,0.8,-0.25
